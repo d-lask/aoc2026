@@ -7,9 +7,10 @@
 
 #include "day1/day1.h"
 #include "day2/day2.h"
+#include "day3/day3.h"
 
 int main(int argc, const char * argv[]) {
     
-    run_day2();
+    run_day3();
     return 0;
 }

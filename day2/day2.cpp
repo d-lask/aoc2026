@@ -1,5 +1,5 @@
 //
-//  day1.cpp
+//  day2.cpp
 //  aoc2026
 //
 //  Created by David Laskey on 12/23/26.
