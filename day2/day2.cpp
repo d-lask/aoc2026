@@ -114,9 +114,6 @@ void run_day2()
     // Part Two
     char *maximized = (char *)malloc(fileLength);
     maximize_distance(RED, text, maximized, fileLength);
-    
-    // TODO: Rearrange instructions, then run travel_distance
     travel_distance(2, RED, maximized, fileLength);
-    
     free(maximized);
 }
