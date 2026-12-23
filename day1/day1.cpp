@@ -105,7 +105,7 @@ void run_part_two(int *countMap)
 void run_day1()
 {
     const char *fileToLoad = "/Users/dlask/Documents/projects/advent-of-code-2026/day1/files/aoc1.txt";
-    int32_t fileLength = 0;
+    int fileLength = 0;
     char *text = (char *)utils_read_file(fileToLoad, &fileLength);
     
     int countMap[1000] = {0};
