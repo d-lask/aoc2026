@@ -11,7 +11,7 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "day2", "target-membership": [ "aoc2026" ] },
+    { "kind": "folder", "path": "day2", "file-types": { "day2.cpp": "sourcecode.cpp.objcpp" }, "target-membership": [ "aoc2026" ] },
     { "kind": "folder", "path": "day1", "file-types": { "day1.cpp": "sourcecode.cpp.objcpp" }, "target-membership": [ "aoc2026" ] },
     { "path": "utils.cpp", "type": "sourcecode.cpp.objcpp", "target-membership": [ "aoc2026/compile-sources" ] },
     { "path": "utils.h" },
