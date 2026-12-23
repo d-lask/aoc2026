@@ -116,4 +116,6 @@ void run_day2()
     maximize_distance(RED, text, maximized, fileLength);
     travel_distance(2, RED, maximized, fileLength);
     free(maximized);
+    
+    free(text);
 }

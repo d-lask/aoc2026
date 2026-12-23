@@ -11,6 +11,8 @@
 
 int main(int argc, const char * argv[]) {
     
+    //run_day1();
+    //run_day2();
     run_day3();
     return 0;
 }

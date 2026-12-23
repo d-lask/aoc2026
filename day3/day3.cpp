@@ -10,5 +10,9 @@
 
 void run_day3()
 {
-    printf("Hello Day 3\n");
+    const char *fileToLoad = "/Users/dlask/Documents/projects/advent-of-code-2026/day3/files/aoc3.txt";
+    int fileLength = 0;
+    char *text = (char *)utils_read_file(fileToLoad, &fileLength);
+    
+    free(text);
 }

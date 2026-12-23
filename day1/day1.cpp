@@ -120,4 +120,6 @@ void run_day1()
     
     run_part_one(countMap);
     run_part_two(countMap);
+    
+    free(text);
 }
